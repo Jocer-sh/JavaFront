@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав'ярня "Арабіка"</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-content">
+        <div class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">Арабіка</span>
+        </div>
+        <nav class="main-nav">
+            <a href="#menu">Меню</a>
+            <a href="#about">Про нас</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+        <div class="cart-status" id="cartStatus">
+            Кошик: <span id="cartCount">0</span>
+        </div>
+    </div>
+</header>
+
+<main class="site-main">
+    <section class="hero" id="menu">
+        <div class="container hero-content">
+            <h1>Кав'ярня "Арабіка"</h1>
+            <p>Найкраща кава та чай у місті. Доставка та самовивіз.</p>
+        </div>
+    </section>
+
+    <section class="filters">
+        <div class="container filters-content">
+            <form class="filters-form" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="searchInput">Пошук</label>
+                    <input type="text" id="searchInput" class="input-text"
+                           placeholder="Введіть назву напою...">
+                </div>
+
+                <div class="form-group">
+                    <label for="categorySelect">Категорія</label>
+                    <select id="categorySelect" class="select">
+                        <option value="all">Усі напої</option>
+                        <option value="coffee">Кава</option>
+                        <option value="tea">Чай</option>
+                        <option value="accessory">Аксесуари</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="sortSelect">Сортування</label>
+                    <select id="sortSelect" class="select">
+                        <option value="default">За замовчуванням</option>
+                        <option value="price-asc">Ціна за зростанням</option>
+                        <option value="price-desc">Ціна за спаданням</option>
+                        <option value="name-asc">За назвою (А-Я)</option>
+                    </select>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="catalog-section">
+        <div class="container">
+            <h2>Наше меню</h2>
+            <div id="noResultsMessage" class="no-results" hidden>
+                На жаль, за вашим запитом нічого не знайдено.
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Товари будуть додані через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2>Про нашу кав'ярню</h2>
+            <p>Ми - команда ентузіастів, які обожнюють якісну каву та чай. У нашій кав'ярні ви знайдете тільки найкраще кавове зерно з різних куточків світу та вишукані сорти чаю.</p>
+        </div>
+    </section>
+
+    <section class="contacts-section" id="contacts">
+        <div class="container">
+            <h2>Контакти</h2>
+            <div class="contacts-grid">
+                <div class="contact-info">
+                    <h3>Адреса</h3>
+                    <p>м. Київ, вул. Гарна</p>
+                    <p>Щодня з 8:00 до 20:00</p>
+                </div>
+                <div class="contact-info">
+                    <h3>Зв'язок</h3>
+                    <p>+380 111 11 11</p>
+                    <p>info@arabika.example</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p>&copy; 2023 Кав'ярня "Арабіка". Усі права захищені.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
